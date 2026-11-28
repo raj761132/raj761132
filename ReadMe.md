@@ -1,4 +1,3 @@
-# 💫 About Me:
 ## About Me<br><br>I'm a Computer Science and Engineering student with a strong passion for software engineering, problem-solving, and building technology-driven solutions. I enjoy exploring how things work under the hood, turning complex ideas into practical applications, and continuously challenging myself to grow as an engineer.<br><br>My interests span Data Structures & Algorithms, Backend Development, Database Management, Android Development, and Cryptography. I believe in learning by building, understanding concepts at their core, and writing solutions that are efficient, scalable, and meaningful.<br><br>Currently, I'm focused on strengthening my engineering fundamentals, developing real-world projects, and preparing myself to contribute to high-impact engineering teams.<br><br>**My philosophy:** Stay curious. Think critically. Build consistently. Never stop learning.
 
 
